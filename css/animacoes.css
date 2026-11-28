@@ -56,12 +56,5 @@
 .anim .step::before { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%; background: var(--laranja); transform: scaleX(0); transform-origin: left; transition: transform .9s cubic-bezier(.65, 0, .25, 1) .35s; }
 .anim .steps.visto .step::before { transform: scaleX(1); }
 
-/* anel da marca girando ao fundo da chamada final */
-.anim .cta-final { position: relative; overflow: hidden; isolation: isolate; }
-.anim .cta-final::before { content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; right: -180px; top: 50%; margin-top: -260px; border-radius: 50%;
-  background: conic-gradient(from 40deg, transparent 0 40deg, rgba(255, 255, 255, .09) 40deg 360deg);
-  -webkit-mask: radial-gradient(closest-side, transparent 80%, #000 81%); mask: radial-gradient(closest-side, transparent 80%, #000 81%);
-  animation: gira 40s linear infinite; }
-@keyframes gira { to { transform: rotate(360deg); } }
 
 @media print { .anim .rv { opacity: 1; transform: none; } .anim .progresso { display: none; } }
