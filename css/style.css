@@ -13,7 +13,7 @@
   --largura: 1680px;      --margem: clamp(20px, 5vw, 96px); }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 112px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--f-texto);
@@ -58,8 +58,8 @@ h3 { font-size: 1.25rem; letter-spacing: -.01em; }
 }
 
 .container { width: 100%; max-width: var(--largura); margin: 0 auto; padding: 0 var(--margem); }
-.logo-img { height: 56px; width: auto; display: block; }
-.site-footer .logo-img { height: 104px; }
+.logo-img { height: clamp(72px, 9vw, 92px); width: auto; display: block; }
+.site-footer .logo-img { height: 144px; }
 .section { padding: clamp(56px, 8vw, 104px) 0; }
 .section--nevoa { background: var(--nevoa); }
 .section--azul { background: var(--azul); color: var(--branco); }
