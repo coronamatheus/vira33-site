@@ -186,7 +186,7 @@ h3 { font-size: 1.25rem; letter-spacing: -.01em; }
 .icon svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .card--dark .icon { background: rgba(255,255,255,.1); color: var(--branco); }
 
-.steps { list-style: none; display: grid; gap: 20px; counter-reset: passo; }
+.steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 20px; counter-reset: passo; }
 @media (min-width: 900px) { .steps { grid-template-columns: repeat(3, 1fr); } }
 .step { position: relative; background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 32px 28px; }
 .step-num { font: 700 3.5rem/1 var(--f-titulo); color: var(--laranja); display: block; margin-bottom: 14px; }
