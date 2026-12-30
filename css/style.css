@@ -121,6 +121,7 @@ h3 { font-size: 1.25rem; letter-spacing: -.01em; }
 .js .nav-menu.is-open { display: flex; }
 .nav-menu a { display: block; padding: 10px 4px; text-decoration: none; font-weight: 500; }
 .nav-menu a:hover { text-decoration: underline; }
+.nav-menu .btn { display: inline-flex; padding: 11px 22px; font-weight: 700; }
 .nav-wrap { flex-basis: 100%; }
 .header-inner { flex-wrap: wrap; }
 
@@ -303,8 +304,9 @@ fieldset { border: 0; padding: 0; margin: 0 0 18px; }
 }
 .radios input { accent-color: var(--azul); width: 18px; height: 18px; margin: 0; }
 .radios label:has(input:checked) { background: var(--nevoa); border-color: var(--azul); border-width: 2px; padding: 9.5px 17.5px; }
-.consent { display: flex; gap: 12px; align-items: flex-start; font-size: .92rem; color: var(--grafite); }
-.consent input { width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: var(--azul); }
+.field .consent { display: flex; font-weight: 500; margin-bottom: 0; gap: 12px; align-items: flex-start; font-size: .92rem; color: var(--grafite); }
+.field .consent input { width: 22px; height: 22px; min-height: 0; padding: 0; margin-top: 2px; flex: none; accent-color: var(--azul); }
+@media (max-width: 959px) { .wpp.is-hidden { visibility: hidden; } }
 .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
 .form-status { margin-top: 16px; padding: 14px 16px; border-radius: 12px; display: none; font-weight: 500; }
 .form-status.show { display: block; }

@@ -17,6 +17,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var form = document.getElementById("form-contato");
   if (!form) return;
+
+  // No celular, esconde o botão flutuante do WhatsApp enquanto o formulário está visível.
+  var wpp = document.querySelector(".wpp");
+  if (wpp && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (itens) {
+      wpp.classList.toggle("is-hidden", itens[itens.length - 1].isIntersecting);
+    }).observe(form);
+  }
+
   if (location.hash === "#lista-de-espera") form.querySelector('input[value="lista-de-espera"]').checked = true;
   var status = document.getElementById("form-status");
   function mostrar(msg, tipo) { status.textContent = msg; status.className = "form-status show " + tipo; }
